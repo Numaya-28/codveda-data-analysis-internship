@@ -1,0 +1,6 @@
+text,Sentiment
+"""I love Python programming!""",Positive
+"""This class is too difficult.""",Negative
+"""I'm feeling happy today.""",Positive
+"""Traffic jams are so annoying!""",Negative
+"""Had a great day at the park.""",Positive
